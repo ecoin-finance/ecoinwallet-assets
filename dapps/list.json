@@ -1,5 +1,5 @@
 {
-    "version": "7.1",
+    "version": "7.2",
     "dapps": [
 
 	    {
@@ -474,6 +474,18 @@
 			"contract": "",
 			"tags": "DEX,Exchange,DeFi,IDO",
             "flag": ""
+		},
+		{
+			"name": "Bitpont",
+			"url": "https://www.bitpont.com/swap/ethereum/",
+			"img": "https://raw.githubusercontent.com/bitpont/bitpont/67ffb318d1cf04b863e111e4ad87877c8a51f34c/assets/ethereum/bitpont-logo.png",
+			"group": "3",
+			"description": "Compare token swap quotes, fees and minimum amounts received before signing.",
+			"links": "",
+			"chains": "SMARTCHAIN,ETHEREUM,POLYGON,BASE",
+			"contract": "",
+			"tags": "DEX,Aggregator,DeFi",
+			"flag": ""
 		}
  
 	]
